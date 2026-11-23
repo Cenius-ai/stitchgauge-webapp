@@ -97,7 +97,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Full-stack app project, delivered as a complete runnable codebase (24 files). Top-level layout: `demo/`, `tests/`. The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
+Full-stack app project, delivered as a complete runnable codebase (15 files). Top-level layout: `demo/`, `tests/`. The setup script (`install.sh`) installs runtime dependencies and loads a starter dataset so the app is immediately usable. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
